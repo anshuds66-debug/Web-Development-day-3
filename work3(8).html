@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <pre id="output"></pre>
+
+  <script>
+    const person = { name: 'Anshu', age: 22, city: 'Mangalore' };
+    let result = '';
+    for (const key in person) {
+      result += `${key}: ${person[key]}\n`;
+    }
+    document.getElementById('output').textContent = result;
+  </script>
+</body>
+</html>

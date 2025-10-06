@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <input id="num" type="number" placeholder="Enter number">
+  <button onclick="check()">Check</button>
+  <p id="result"></p>
+
+  <script>
+    function check() {
+      const n = parseInt(document.getElementById('num').value);
+      const res = (n % 2 === 0) ? 'Even' : 'Odd';
+      document.getElementById('result').textContent = res;
+    }
+  </script>
+</body>
+</html>
